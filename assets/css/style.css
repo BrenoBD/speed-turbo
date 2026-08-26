@@ -104,7 +104,7 @@ a { color: inherit; }
    PLANOS
    ========================================================================= */
 .plans { background: var(--bg); }
-.plans-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; align-items: stretch; }
+.plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px; align-items: stretch; }
 .plan-card {
   background: #fff; border: 1.5px solid var(--accent); border-radius: var(--radius);
   padding: 34px 22px 24px; position: relative; text-align: center;
