@@ -19,6 +19,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://lp.speedturbo.com.br/campos-belos</loc>
+    <lastmod>2026-08-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lp.speedturbo.com.br/sao-domingos</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://lp.speedturbo.com.br/links</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
