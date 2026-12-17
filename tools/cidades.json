@@ -1,0 +1,129 @@
+{
+  "_leia": "Fonte única dos planos e cidades. Depois de editar, rode: python3 tools/gerar-paginas.py",
+  "webhook": "https://n8n.fatemarketing.com.br/webhook/02655c55-309d-4a7f-a9c2-f1c73454b16b",
+  "planos_goias": [
+    {
+      "mega": "250", "unidade": "MEGA", "preco": "89,90",
+      "desc": "Para o dia a dia da casa: redes sociais, estudos e streaming.",
+      "beneficios": ["Wi-Fi para toda a família", "Instalação grátis", "Suporte técnico aqui da região"],
+      "watch": true
+    },
+    {
+      "mega": "500", "unidade": "MEGA", "preco": "119,90", "preco_de": "139,90",
+      "badge": "Mais escolhido", "destaque": true,
+      "desc": "Para famílias conectadas, games e home office.",
+      "beneficios": ["Ping otimizado para jogos", "Vários aparelhos ao mesmo tempo", "Instalação grátis", "Suporte técnico aqui da região"],
+      "watch": true
+    },
+    {
+      "mega": "650", "unidade": "MEGA", "preco": "139,90",
+      "desc": "Mais velocidade com ótimo custo-benefício.",
+      "beneficios": ["Ping otimizado para jogos", "Downloads mais rápidos", "Instalação grátis", "Suporte técnico aqui da região"],
+      "watch": true
+    },
+    {
+      "mega": "1", "unidade": "GIGA", "preco": "249,90", "preco_de": "339,90",
+      "badge": "Máxima velocidade",
+      "desc": "Para quem exige o máximo de performance.",
+      "beneficios": ["Ping otimizado para jogos", "Casa cheia de telas sem travar", "Instalação grátis", "Suporte técnico aqui da região"],
+      "watch": true
+    }
+  ],
+  "cidades": [
+    {
+      "slug": "", "arquivo": "index.html",
+      "nome": "Posse e Rosário", "curto": "Posse", "uf": "GO",
+      "area": ["Posse", "Rosário"],
+      "wa": "5562999302255", "fone": "(62) 99930-2255",
+      "planos": "planos_goias"
+    },
+    {
+      "slug": "campos-belos", "arquivo": "campos-belos.html",
+      "nome": "Campos Belos", "curto": "Campos Belos", "uf": "GO",
+      "area": ["Campos Belos"],
+      "wa": "5562999302255", "fone": "(62) 99930-2255",
+      "planos": "planos_goias"
+    },
+    {
+      "slug": "sao-domingos", "arquivo": "sao-domingos.html",
+      "nome": "São Domingos e Divinópolis", "curto": "São Domingos", "uf": "GO",
+      "area": ["São Domingos", "Divinópolis de Goiás"],
+      "wa": "5562999302255", "fone": "(62) 99930-2255",
+      "planos": "planos_goias"
+    },
+    {
+      "slug": "bom-jesus-da-lapa", "arquivo": "bom-jesus-da-lapa.html",
+      "nome": "Bom Jesus da Lapa", "curto": "Bom Jesus da Lapa", "uf": "BA",
+      "area": ["Bom Jesus da Lapa"],
+      "wa": "557798365019", "fone": "(77) 9836-5019",
+      "planos": [
+        {
+          "mega": "200", "unidade": "MEGA", "preco": "69,99",
+          "desc": "Para o casal conectado e o uso do dia a dia.",
+          "beneficios": ["Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": false
+        },
+        {
+          "mega": "300", "unidade": "MEGA", "preco": "79,99",
+          "desc": "Ótimo custo-benefício para a casa toda.",
+          "beneficios": ["Conexão estável", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        },
+        {
+          "mega": "500", "unidade": "MEGA", "preco": "99,99",
+          "badge": "Mais escolhido", "destaque": true,
+          "desc": "Para famílias conectadas, games e home office.",
+          "beneficios": ["Ping otimizado para jogos", "Vários aparelhos ao mesmo tempo", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        },
+        {
+          "mega": "700", "unidade": "MEGA", "preco": "129,99",
+          "desc": "Performance superior para trabalho e lazer.",
+          "beneficios": ["Ping otimizado para jogos", "Downloads mais rápidos", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        },
+        {
+          "mega": "1", "unidade": "GIGA", "preco": "199,99",
+          "badge": "Máxima velocidade",
+          "desc": "Para quem exige o máximo de performance.",
+          "beneficios": ["Ping otimizado para jogos", "Casa cheia de telas sem travar", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        }
+      ]
+    },
+    {
+      "slug": "correntina", "arquivo": "correntina.html",
+      "nome": "Correntina", "curto": "Correntina", "uf": "BA",
+      "area": ["Correntina"],
+      "wa": "557798365019", "fone": "(77) 9836-5019",
+      "planos": [
+        {
+          "mega": "100", "unidade": "MEGA", "preco": "59,99",
+          "desc": "Para o casal conectado e o uso do dia a dia.",
+          "beneficios": ["Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": false
+        },
+        {
+          "mega": "200", "unidade": "MEGA", "preco": "79,99",
+          "desc": "Ótimo custo-benefício para a casa toda.",
+          "beneficios": ["Conexão estável", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        },
+        {
+          "mega": "400", "unidade": "MEGA", "preco": "99,99",
+          "badge": "Mais escolhido", "destaque": true,
+          "desc": "Para famílias conectadas, games e home office.",
+          "beneficios": ["Ping otimizado para jogos", "Vários aparelhos ao mesmo tempo", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        },
+        {
+          "mega": "600", "unidade": "MEGA", "preco": "109,99",
+          "badge": "Mais veloz",
+          "desc": "Performance superior para trabalho e lazer.",
+          "beneficios": ["Ping otimizado para jogos", "Downloads mais rápidos", "Instalação grátis", "Suporte técnico aqui da região"],
+          "watch": true
+        }
+      ]
+    }
+  ]
+}
